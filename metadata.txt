@@ -1,0 +1,20 @@
+[general]
+name=WAHIS Outbreak Visualiser
+qgisMinimumVersion=3.16
+description=Interactive visualisation of WAHIS (WOAH) global animal disease outbreak data. Fully self-contained — 223,773-row dataset bundled inside the plugin. No file upload required.
+version=1.0.0
+author=Suhel KC
+email=suhel.kc@yahoo.com
+about=Open the dialog and start exploring immediately — no CSV download or file selection needed. The full WAHIS outbreak dataset (223,773 rows, gzip-compressed to 6.1 MB) ships inside the plugin. Filter by disease, country, region, terrestrial/aquatic, epi-unit type, wild/domestic status, cluster status, notification reason, reporting level, species, and date range. Render as graduated point symbols or kernel-density heatmap. Export any filtered subset as CSV. Built for veterinary epidemiology and One Health research.
+
+tracker=https://github.com/suhelkc/wahis-visualiser/issues
+repository=https://github.com/suhelkc/wahis-visualiser
+homepage=https://github.com/suhelkc/wahis-visualiser
+
+tags=animal disease, outbreak, WAHIS, WOAH, OIE, veterinary, epidemiology, heatmap, one health, livestock, offline, bundled, Nepal, South Asia
+
+category=Plugins
+icon=icon.png
+experimental=False
+deprecated=False
+hasProcessingProvider=no
